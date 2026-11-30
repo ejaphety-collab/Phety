@@ -79,4 +79,24 @@ footer{background:#4E342E;color:white;padding:20px}
 </footer>
 
 </body>
+  <!-- UWANJA WA MAONI -->
+<div style="background:white; padding:25px; border-radius:20px; margin:20px 10px; text-align:center;">
+  <h2 style="color:#2d2a00;">⭐ Maoni ya Wateja Wetu</h2>
+  <p>"Asali tamu sana! Nilinunua 1L Arusha, imefika haraka."<br><b>- Neema, Arusha</b> ⭐⭐⭐⭐⭐</p>
+  <hr>
+  <p>"Asali safi kabisa, sio kama za sokoni. Nimerudia kununua."<br><b>- Baraka, Moshi</b> ⭐⭐⭐⭐⭐</p>
+  <hr>
+  <h3>Toa Maoni Yako 👇</h3>
+  <input id="jina" placeholder="Jina lako" style="width:90%; padding:12px; margin:5px; border-radius:10px; border:1px solid #ccc;"><br>
+  <textarea id="maoni" placeholder="Andika maoni yako kuhusu asali..." style="width:90%; padding:12px; margin:5px; border-radius:10px; border:1px solid #ccc;"></textarea><br>
+  <button onclick="tumaMaoni()" style="background:#25D366; color:white; padding:12px 25px; border:none; border-radius:20px; font-weight:bold;">Tuma Maoni WhatsApp</button>
+</div>
+<script>
+function tumaMaoni(){
+  var j = document.getElementById('jina').value;
+  var m = document.getElementById('maoni').value;
+  var msg = "Habari Beekeeper! Maoni yangu: Jina: " + j + " - Maoni: " + m;
+  window.open("https://wa.me/255758880857?text=" + encodeURIComponent(msg));
+}
+</script>
 </html>
